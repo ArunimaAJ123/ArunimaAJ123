@@ -2,7 +2,7 @@
 
 
 
-![Contributor - Hack The Stack](https://github.com/user-attachments/assets/e9bb3136-d498-4d9e-8985-88596e8d56fc)
+
 
 <img src = "https://github.com/user-attachments/assets/e9bb3136-d498-4d9e-8985-88596e8d56fc" width=300px height=600px>
 
